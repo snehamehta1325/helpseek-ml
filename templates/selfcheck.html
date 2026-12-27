@@ -1,0 +1,10 @@
+{% extends 'base.html' %}{% block title %}Self-check | HelpSeek ML{% endblock %}{% block content %}
+<div class="eyebrow">WELLBEING SELF-CHECK</div><h1 class="page-title">WHO-5 <span>self-check.</span></h1>
+<p class="lead">Over the last two weeks, how often was each statement true for you? Your answers stay in your browser and are not sent or saved. This is not a diagnosis, and it is separate from the research model.</p>
+<section class="panel"><div id="who5">
+{% for q in ['I have felt cheerful and in good spirits','I have felt calm and relaxed','I have felt active and vigorous','I woke up feeling fresh and rested','My daily life has been filled with things that interest me'] %}
+<label class="field">{{q}}<select><option value="">Select</option>{% for t in ['At no time','Some of the time','Less than half of the time','More than half of the time','Most of the time','All of the time'] %}<option value="{{loop.index0}}">{{t}}</option>{% endfor %}</select></label><br>{% endfor %}
+</div><h2 id="score" aria-live="polite">Answer all five to see your score.</h2><p id="advice"></p>
+<p class="muted small">WHO-5 Well-Being Index, World Health Organization Regional Office for Europe, 1998. Non-commercial educational use.</p></section>
+<section class="help-banner"><h2>Support is for everyone</h2><p>Whatever your score, you can talk to someone you trust or a mental-health professional. In India, Tele-MANAS is available on <strong>14416</strong>. In an emergency, call 112.</p></section>
+<script>const s=[...document.querySelectorAll('#who5 select')];s.forEach(x=>x.onchange=()=>{if(s.some(y=>y.value===''))return;const v=s.reduce((a,y)=>a+Number(y.value),0)*4;document.querySelector('#score').textContent='Your score: '+v+' / 100';document.querySelector('#advice').textContent=v<=50?'This suggests low wellbeing lately. Please consider talking to a mental-health professional.':'This suggests reasonable wellbeing lately. If something still feels wrong, it is still worth talking to someone.'})</script>{% endblock %}
