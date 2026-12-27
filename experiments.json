@@ -1,0 +1,78 @@
+{
+  "with": [
+    {
+      "name": "Baseline (majority)",
+      "accuracy": 50.6,
+      "std": 0.3,
+      "f1": 67.2
+    },
+    {
+      "name": "Logistic Regression",
+      "accuracy": 83.2,
+      "std": 3.0,
+      "f1": 84.5
+    },
+    {
+      "name": "KNN",
+      "accuracy": 78.5,
+      "std": 3.6,
+      "f1": 79.2
+    },
+    {
+      "name": "Random Forest",
+      "accuracy": 78.8,
+      "std": 3.0,
+      "f1": 79.4
+    },
+    {
+      "name": "Naive Bayes",
+      "accuracy": 83.2,
+      "std": 2.3,
+      "f1": 84.1
+    },
+    {
+      "name": "Stacking",
+      "accuracy": 82.7,
+      "std": 2.4,
+      "f1": 83.6
+    }
+  ],
+  "without": [
+    {
+      "name": "Baseline (majority)",
+      "accuracy": 50.6,
+      "std": 0.3,
+      "f1": 67.2
+    },
+    {
+      "name": "Logistic Regression",
+      "accuracy": 70.1,
+      "std": 4.8,
+      "f1": 70.4
+    },
+    {
+      "name": "KNN",
+      "accuracy": 64.2,
+      "std": 4.6,
+      "f1": 63.8
+    },
+    {
+      "name": "Random Forest",
+      "accuracy": 64.4,
+      "std": 5.5,
+      "f1": 65.7
+    },
+    {
+      "name": "Naive Bayes",
+      "accuracy": 68.2,
+      "std": 3.7,
+      "f1": 66.5
+    },
+    {
+      "name": "Stacking",
+      "accuracy": 67.1,
+      "std": 5.5,
+      "f1": 66.5
+    }
+  ]
+}

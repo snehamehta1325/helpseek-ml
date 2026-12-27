@@ -1,0 +1,195 @@
+{
+  "sample_count": 1259,
+  "train_count": 1007,
+  "test_count": 252,
+  "positive_rate": 0.506,
+  "accuracy": 0.6627,
+  "precision": 0.6807,
+  "recall": 0.6328,
+  "f1": 0.6559,
+  "confusion_matrix": [
+    [
+      86,
+      38
+    ],
+    [
+      47,
+      81
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n           0       0.65      0.69      0.67       124\n           1       0.68      0.63      0.66       128\n\n    accuracy                           0.66       252\n   macro avg       0.66      0.66      0.66       252\nweighted avg       0.66      0.66      0.66       252\n",
+  "class_distribution": {
+    "No": 622,
+    "Yes": 637
+  },
+  "age_distribution": {
+    "18\u201325": 217,
+    "26\u201335": 701,
+    "36\u201345": 277,
+    "46\u201360": 52,
+    "61+": 4
+  },
+  "algorithm": "Logistic Regression (work_interfere removed to avoid leakage)",
+  "target": "Self-reported mental-health treatment (Yes/No)",
+  "split": "Stratified 80/20 holdout; random_state=42",
+  "importance": [
+    [
+      "Family history of mental health conditions?",
+      10.5
+    ],
+    [
+      "Gender (optional category)",
+      0.5
+    ],
+    [
+      "Age",
+      -0.5
+    ],
+    [
+      "Are mental health care options available?",
+      -0.6
+    ],
+    [
+      "How easy is taking mental-health-related leave?",
+      -1.0
+    ],
+    [
+      "Is mental health treatment information kept anonymous?",
+      -1.2
+    ],
+    [
+      "Does your workplace provide mental health benefits?",
+      -1.4
+    ]
+  ],
+  "fairness": [
+    {
+      "group": "Gender: Male",
+      "n": 201,
+      "accuracy": 64.7,
+      "recall": 55.6
+    },
+    {
+      "group": "Gender: Female",
+      "n": 48,
+      "accuracy": 75.0,
+      "recall": 83.3
+    },
+    {
+      "group": "Gender: Other / Prefer not to say",
+      "n": 3,
+      "accuracy": 33.3,
+      "recall": 50.0
+    },
+    {
+      "group": "Age: 31\u201340",
+      "n": 99,
+      "accuracy": 67.7,
+      "recall": 68.8
+    },
+    {
+      "group": "Age: 41+",
+      "n": 38,
+      "accuracy": 55.3,
+      "recall": 55.6
+    },
+    {
+      "group": "Age: 18\u201330",
+      "n": 113,
+      "accuracy": 68.1,
+      "recall": 61.5
+    }
+  ],
+  "insights": {
+    "Family history of mental health conditions?": [
+      [
+        "No",
+        35.5,
+        767
+      ],
+      [
+        "Yes",
+        74.2,
+        492
+      ]
+    ],
+    "Does your workplace provide mental health benefits?": [
+      [
+        "Don't know",
+        37.0,
+        408
+      ],
+      [
+        "No",
+        48.4,
+        374
+      ],
+      [
+        "Yes",
+        63.9,
+        477
+      ]
+    ],
+    "Are mental health care options available?": [
+      [
+        "No",
+        41.3,
+        501
+      ],
+      [
+        "Not sure",
+        39.2,
+        314
+      ],
+      [
+        "Yes",
+        69.1,
+        444
+      ]
+    ],
+    "Is mental health treatment information kept anonymous?": [
+      [
+        "Don't know",
+        45.3,
+        819
+      ],
+      [
+        "No",
+        58.5,
+        65
+      ],
+      [
+        "Yes",
+        60.8,
+        375
+      ]
+    ],
+    "How easy is taking mental-health-related leave?": [
+      [
+        "Don't know",
+        45.1,
+        563
+      ],
+      [
+        "Somewhat difficult",
+        65.1,
+        126
+      ],
+      [
+        "Somewhat easy",
+        49.2,
+        266
+      ],
+      [
+        "Very difficult",
+        68.4,
+        98
+      ],
+      [
+        "Very easy",
+        50.0,
+        206
+      ]
+    ]
+  }
+}
