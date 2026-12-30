@@ -6,6 +6,10 @@
 ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_App-7C3AED?style=for-the-badge)](https://helpseek-ml.onrender.com)
+
+> Hosted on Render's free tier. The first request after inactivity may take 50 seconds or more.
+
 ## Project Overview
 
 HelpSeek ML is a machine learning research application that explores self-reported mental health treatment-seeking patterns using the OSMI tech-workplace surveys.
